@@ -1,3 +1,8 @@
+.body {
+    font-family: sans-serif;
+    font: bolder;
+    font-style::normal ;
+}
 .header {
 width: 1004px;
 height: 103px;
@@ -17,26 +22,35 @@ padding-left: 500px;
     position: absolute;
     left: 50px;
     align-items: center;
+    position: absolute;
 }
 .a1 {
     width: 92px;
     height: 39px;
     background-color: #fdde55;
+    align-items: center;
+    position: absolute;
 }
 .a2 {
     width: 92px;
     height: 39px;
     background-color: #fdde55;
+    align-items: center;
+    position: absolute;
 }
 .a3 {
     width: 92px;
     height: 39px;
     background-color: #fdde55;
+    align-items: center;
+    position: absolute;
 }
 .a4 {
     width: 92px;
     height: 39px;
     background-color: #fdde55;
+    align-items: center;
+    position: absolute;
 }
 .q1 {
     width: 377px;
@@ -288,9 +302,4 @@ padding-left: 500px;
   border: none;
   cursor: pointer;
   font: bolder;
-}
-.texto {
-    font-size: 40px;
-    font: bolder;
-    align-items: center;
 }
